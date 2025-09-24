@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrowHope - Veterinary Medicines & Animal Healthcare</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader-container" id="loader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Top Contact Bar -->
+  <div class="contact-info fade-in-section">
+    <div class="contact-info-container">
+      <a href="https://maps.google.com/?q=Plot+No.+10+Industrial+Area+Sainsiwala+Himuda+Baddi+HP">
+        <i class="fas fa-map-marker-alt"></i>
+        Plot No. 10, Industrial Area, Sainsiwala, Himuda, Baddi (HP)
+      </a>
+      <a href="tel:+917814145581">
+        <i class="fas fa-phone-alt"></i>
+        +91 78141-45581
+      </a> 
+      <a href="#">
+        <i class="fas fa-envelope"></i>
+        growhopelifesciences@gmail.com
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <nav class="main-navbar fade-in-section">
+    <div class="container">
+      <div class="navbar-container">
+        <!-- Logo -->
+        <a href="#" class="navbar-brand">
+          <div class="logo-container">
+            <!-- Replace this placeholder with your actual logo image -->
+            <img src="img/logo.png" alt="GrowHope Logo">
+            <!-- <div class="logo-placeholder">G</div> -->
+          </div>
+          GrowHope
+        </a>
+
+        <!-- Navigation Menu (Center) -->
+        <div class="navbar-center">
+          <ul class="navbar-nav">
+            <li><a href="#" class="nav-link">Home</a></li>
+            
+            <li class="dropdown">
+              <a href="#about" class="nav-link">
+                About Us
+                <i class="fas  "></i>
+              </a>
+              <!-- <div class="dropdown-content">
+                <a href="#company-profile">Company Profile</a>
+                <a href="#innovation-quality">Innovation and Quality</a>
+                <a href="#accreditation">Accreditation</a>
+                <a href="#blogs">Blogs</a>
+              </div> -->
+            </li>
+            
+            <li class="dropdown">
+              <a href="#products" class="nav-link">
+                Products
+                <i class="fas "></i>
+              </a>
+              <!-- <div class="dropdown-content">
+                <a href="#livestock">Livestock</a>
+                <a href="#equine">Equine</a>
+                <a href="#poultry">Poultry</a>
+                <a href="#pets">Pets</a>
+              </div> -->
+            </li>
+            
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Buttons (Right) -->
+        <div class="contact-buttons">
+          <a href="tel:+917814145581" class="btn-call">
+            <i class="fas fa-phone"></i>Call Now
+          </a>
+          <a href="https://wa.me/917814145581" class="btn-whatsapp">
+            <i class="fab fa-whatsapp"></i>WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active" style="background-image: url('img/carousal1.png');">
+        <div class="carousel-caption">
+          <h2>Trusted Veterinary Care</h2>
+          <p>Quality medicines for healthier animals and better farming</p>
+          <div class="mt-4">
+            <a href="#products" class="btn-primary-custom me-3">View Products</a>
+            <!-- <a href="tel:+917814145581" class="btn btn-outline-light btn-lg">Get Quote</a> -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item" style="background-image: url('img/carousal2.jpg');">
+        <div class="carousel-caption">
+          <h2>Expert Animal Healthcare</h2>
+          <p>Serving farmers and pet owners since 2004 with dedication</p>
+          <div class="mt-4">
+            <!-- <a href="https://wa.me/917814145581" class="btn-primary-custom me-3">Contact Us</a> -->
+            <a href="#about" class="btn-primary-custom me-3">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item" style="background-image: url('img/carousal3.jpg');">
+        <div class="carousel-caption">
+          <h2>Quality You Can Trust</h2>
+          <p>Advanced formulations for livestock and companion animals</p>
+          <div class="mt-4">
+            <a href="mailto:info@growhope.in" class="btn-primary-custom me-3">Contact us</a>
+            <!-- <a href="#contact" class="btn btn-outline-light btn-lg">Get Directions</a> -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section fade-in-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Left Content -->
+        <div class="col-lg-6">
+          <h2 class="about-title">About <span style="color: var(--primary-color);">GrowHope</span></h2>
+          <p class="about-description">
+            We Offer Comprehensive, Innovative, High Quality And Safe Feed Supplements/Ayurvedic Organic Medicines for Dairy Cattle, Equines, poultry, swine & Pets for Enhanced Productivity And Better Health Of Animals.
+          </p>
+          
+          <!-- Feature Grid -->
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <div class="feature-item d-flex align-items-start">
+                <div class="feature-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>SUPERIOR SAFETY PRACTICES</h5>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6 mb-3">
+              <div class="feature-item d-flex align-items-start">
+                <div class="feature-icon">
+                  <i class="fas fa-calendar-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>SERVING ANIMALS SINCE 2004</h5>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6 mb-3">
+              <div class="feature-item d-flex align-items-start">
+                <div class="feature-icon">
+                  <i class="fas fa-leaf"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>EXCEPTIONAL INGREDIENT QUALITY</h5>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6 mb-3">
+              <div class="feature-item d-flex align-items-start">
+                <div class="feature-icon">
+                  <i class="fas fa-user-md"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>MADE BY NUTRITION EXPERTS</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-lg-6">
+          <div class="about-image-container">
+            <img src="img/growhope.png" class="img-fluid rounded" alt="GrowHope Veterinary Medicines">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- We Deal In Section -->
+  <section class="section we-deal-section fade-in-section">
+    <div class="container">
+      <h2 class="section-title">We Deal In</h2>
+      
+      <div class="row">
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="deal-card">
+            <div class="deal-image">
+              <img src="img/livestock.jpg" alt="Livestock" class="img-fluid">
+            </div>
+            <div class="deal-content">
+              <h4>LIVESTOCK</h4>
+              <a href="livestock.html" class="btn-explore">Explore Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="deal-card">
+            <div class="deal-image">
+              <img src="img/poultry.jpg" alt="Poultry" class="img-fluid">
+            </div>
+            <div class="deal-content">
+              <h4>POULTRY</h4>
+              <a href="poultry.html" class="btn-explore">Explore Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="deal-card">
+            <div class="deal-image">
+              <img src="img/equine.jpg" alt="Equine" class="img-fluid">
+            </div>
+            <div class="deal-content">
+              <h4>EQUINE</h4>
+              <a href="equine.html" class="btn-explore">Explore Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="deal-card">
+            <div class="deal-image">
+              <img src="img/pets.jpg" alt="Pets" class="img-fluid">
+            </div>
+            <div class="deal-content">
+              <h4>PETS</h4>
+              <a href="pets.html" class="btn-explore">Explore Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="section fade-in-section">
+    <div class="container">
+      <h2 class="section-title">Latest Products</h2>
+      <p class="section-subtitle">Our whole products are made by expert team members with premium quality standards.</p>
+      
+      <!-- Products Container -->
+      <div class="products-container">
+        <div class="products-slider" id="productsSlider">
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product1.jpg" alt="Vetferol-M Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>CalHope-Advance</h5>
+                <p>Liquid Feed Supplement of Minerals & Vitamins for Cattle Feeding</p>
+              </div>
+              <a href="products/product1.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+          
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product2.jpg" alt="Fibrok Maskit Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>ZigroLiv</h5>
+                <p>Potent Liver Tonic</p>
+              </div>
+              <a href="products/product2.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+          
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product3.jpg" alt="Utro Kahra Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>Grobolite</h5>
+                <p>Pre calving Supplement for Pregnant Animals</p>
+              </div>
+              <a href="products/product3.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+          
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product4.jpg" alt="MilkMood Powder Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>UltroStay</h5>
+                <p>Ecobolic, Uterine Stimulant Cum Cleanser</p>
+              </div>
+              <a href="products/product4.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+          
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product5.jpg" alt="Fat-XP Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>EnerWell</h5>
+                <p>High Energy Supplement for Pre & Post Calving Period</p>
+              </div>
+              <a href="products/product5.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product6.jpg" alt="CalHope Liquid Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>Pentamin</h5>
+                <p>Multi Vitamin, Multi Mineral & Amino Acid Tonic</p>
+              </div>
+              <a href="products/product6.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product7.jpg" alt="Masti-Out Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>Bovirich H</h5>
+                <p>Liquid supplement of Vitamins For Cattle & Poultry Feeding</p>
+              </div>
+              <a href="products/product7.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card-simple">
+            <div class="product-image-simple">
+              <img src="img/products/product8.jpg" alt="Masti-Out Product" class="product-img">
+            </div>
+            <div class="product-info-simple">
+              <div>
+                <h5>Bovirich H</h5>
+                <p>Liquid supplement of Vitamins For Cattle & Poultry Feeding</p>
+              </div>
+              <a href="products/product8.html" class="btn-view-details">View Details</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="slider-progress">
+          <div class="slider-progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Enhanced Navigation Arrows -->
+        <div class="products-navigation">
+          <button class="nav-arrow nav-prev" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="nav-arrow nav-next" id="nextBtn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Enhanced View All Products Button -->
+      <div class="view-all-container">
+        <a href="all_products.html" class="btn-primary-custom">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section fade-in-section">
+    <div class="container">
+      <h2 class="section-title text-white">Get In Touch</h2>
+      <p class="section-subtitle text-white">Ready to order? Contact us for the best prices and expert advice</p>
+      
+      <div class="contact-grid">
+        <div class="contact-item">
+          <i class="fas fa-phone-alt"></i>
+          <h4>Call Us</h4>
+          <a href="tel:+917814145581">+91 78141-45581</a>
+        </div>
+
+        <div class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <h4>WhatsApp</h4>
+          <a href="https://wa.me/917814145581">Chat with us</a>
+        </div>
+
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <h4>Email</h4>
+          <a href="mailto:info@growhope.in">info@growhope.in</a>
+        </div>
+
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Visit Us</h4>
+          <a href="https://maps.google.com/?q=Plot+No.+10+Industrial+Area+Sainsiwala+Himuda+Baddi+HP">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer fade-in-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5><i class="fas fa-seedling me-2"></i>GrowHope Traders Pvt. Ltd.</h5>
+          <p>Your trusted partner in animal healthcare since 2004. Quality medicines for better animal health and farming success.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <!-- <li><a href="mailto:info@growhope.in">Email Support</a></li> -->
+          </ul>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h5>Contact Info</h5>
+          <ul>
+            <li><i class="fas fa-map-marker-alt me-2"></i>Plot No. 10, Industrial Area, Sainsiwala, Himuda, Baddi (HP) - 174103</li>
+            <li><i class="fas fa-phone me-2"></i>+91 78141-45581</li>
+            <li><i class="fas fa-envelope me-2"></i>info@growhope.in</li>
+            <li><i class="fas fa-globe me-2"></i>www.growhope.in</li>
+          </ul>
+        </div>
+      </div>
+      
+      <hr class="my-4">
+      <div class="text-center">
+        <p>&copy; 2025 GrowHope Traders Pvt. Ltd. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/917814145581" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

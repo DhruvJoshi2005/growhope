@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Products - GrowHope Veterinary Medicines & Animal Healthcare</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all_products.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader-container" id="loader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Top Contact Bar -->
+    <div class="contact-info fade-in-section">
+        <div class="contact-info-container">
+            <a href="https://maps.google.com/?q=Plot+No.+10+Industrial+Area+Sainsiwala+Himuda+Baddi+HP">
+                <i class="fas fa-map-marker-alt"></i>
+                Plot No. 10, Industrial Area, Sainsiwala, Himuda, Baddi (HP)
+            </a>
+            <a href="tel:+917814145581">
+                <i class="fas fa-phone-alt"></i>
+                +91 78141-45581
+            </a> 
+            <a href="mailto:info@growhope.in">
+                <i class="fas fa-envelope"></i>
+                info@growhope.in
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-navbar fade-in-section">
+        <div class="container">
+            <div class="navbar-container">
+                <!-- Logo -->
+                <a href="index.html" class="navbar-brand">
+                    <div class="logo-container">
+                        <img src="img/logo.png" alt="GrowHope Logo">
+                    </div>
+                    GrowHope
+                </a>
+
+                <!-- Navigation Menu (Center) -->
+                <div class="navbar-center">
+                    <ul class="navbar-nav">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="index.html#about" class="nav-link">About Us</a></li>
+                        <li><a href="#" class="nav-link active">Products</a></li>
+                        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Buttons (Right) -->
+                <div class="contact-buttons">
+                    <a href="tel:+917814145581" class="btn-call">
+                        <i class="fas fa-phone"></i>Call Now
+                    </a>
+                    <a href="https://wa.me/917814145581" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title">Pet Products</h1>
+                    <p class="page-subtitle">Premium quality veterinary medicines and healthcare solutions for your beloved pets</p>
+                    <nav aria-label="breadcrumb">
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="all-products-section">
+        <div class="container">
+            <!-- Filter and Search Section -->
+            <div class="products-controls">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="search-box">
+                            <input type="text" id="searchInput" placeholder="Search pet products..." class="form-control">
+                            <i class="fas fa-search search-icon"></i>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="filter-controls">
+                            <select id="sortBy" class="form-select">
+                                <option value="default">Sort By</option>
+                                <option value="name-asc">Name (A-Z)</option>
+                                <option value="name-desc">Name (Z-A)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Count -->
+            <div class="products-count">
+                <p>Showing <span id="productCount">0</span> pet products</p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <div class="text-center">
+                    <i class="fas fa-search fa-3x mb-3 text-muted"></i>
+                    <h4>No Products Found</h4>
+                    <p>Try adjusting your search criteria</p>
+                    <button class="btn-primary-custom" onclick="clearFilters()">Clear Search</button>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container" id="loadMoreContainer">
+                <button class="btn-primary-custom" id="loadMoreBtn">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section fade-in-section">
+        <div class="container">
+            <h2 class="section-title text-white">Need Help Choosing Products?</h2>
+            <p class="section-subtitle text-white">Contact our experts for personalized recommendations and bulk pricing</p>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>Call Us</h4>
+                    <a href="tel:+917814145581">+91 78141-45581</a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h4>WhatsApp</h4>
+                    <a href="https://wa.me/917814145581">Chat with us</a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <a href="mailto:info@growhope.in">info@growhope.in</a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Visit Us</h4>
+                    <a href="https://maps.google.com/?q=Plot+No.+10+Industrial+Area+Sainsiwala+Himuda+Baddi+HP">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer fade-in-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-seedling me-2"></i>GrowHope Traders Pvt. Ltd.</h5>
+                    <p>Your trusted partner in animal healthcare since 2004. Quality medicines for better animal health and farming success.</p>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="mailto:info@growhope.in">Email Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Plot No. 10, Industrial Area, Sainsiwala, Himuda, Baddi (HP) - 174103</li>
+                        <li><i class="fas fa-phone me-2"></i>+91 78141-45581</li>
+                        <li><i class="fas fa-envelope me-2"></i>info@growhope.in</li>
+                        <li><i class="fas fa-globe me-2"></i>www.growhope.in</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 GrowHope Traders Pvt. Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917814145581" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+    <!-- Pet Products JavaScript -->
+    <script>
+        // All products data array
+        const allProducts = [
+            {
+                id: 1,
+                name: "CalHope-Advance",
+                description: "Liquid Feed Supplement of Minerals & Vitamins for Cattle Feeding",
+                image: "img/products/product1.jpg",
+                category: "livestock",
+                link: "products/product1.html"
+            },
+            {
+                id: 2,
+                name: "ZigroLiv",
+                description: "Potent Liver Tonic",
+                image: "img/products/product2.jpg",
+                category: "livestock",
+                link: "products/product2.html"
+            },
+            {
+                id: 3,
+                name: "Grobolite",
+                description: "Pre calving Supplement for Pregnant Animals",
+                image: "img/products/product3.jpg",
+                category: "livestock",
+                link: "products/product3.html"
+            },
+            {
+                id: 4,
+                name: "UltroStay",
+                description: "Ecobolic, Uterine Stimulant Cum Cleanser",
+                image: "img/products/product4.jpg",
+                category: "livestock",
+                link: "products/product4.html"
+            },
+            {
+                id: 5,
+                name: "EnerWell",
+                description: "High Energy Supplement for Pre & Post Calving Period",
+                image: "img/products/product5.jpg",
+                category: "livestock",
+                link: "products/product5.html"
+            },
+            {
+                id: 6,
+                name: "PETAMIN",
+                description: "Multi Vitamin, Multi Mineral & Amino Acid Tonic",
+                image: "img/products/product6.jpg",
+                category: "pets",
+                link: "products/product6.html"
+            },
+            {
+                id: 7,
+                name: "Bovirich H",
+                description: "Liquid supplement of Vitamins For Cattle & Poultry Feeding",
+                image: "img/products/product7.jpg",
+                category: "poultry",
+                link: "products/product7.html"
+            },
+            {
+                id: 8,
+                name: "Paw-Liv",
+                description: "Liver Tonic & Appetizer",
+                image: "img/products/product8.jpg",
+                category: "pets",
+                link: "products/product8.html"
+            },
+            {
+                id: 9,
+                name: "CalHope Gel",
+                description: "Ionic Calcium & Organic Phosphorus",
+                image: "img/products/product9.jpg",
+                category: "livestock",
+                link: "products/product9.html"
+            },
+            {
+                id: 10,
+                name: "CalHope-Bolus",
+                description: "With The Power of Shatavari, Jivanti, Kamboji & Safed Musli",
+                image: "img/products/product10.png",
+                category: "equine",
+                link: "products/product10.html"
+            },
+            {
+                id: 11,
+                name: "Masti-Out",
+                description: "A Complete Mastitis solution and Udder care",
+                image: "img/products/product11.png",
+                category: "poultry",
+                link: "products/product11.html"
+            },
+            {
+                id: 12,
+                name: "MinGrow-21",
+                description: "Feed Supplement of Trace Minerals with Live Yeast Culture for optimal growth",
+                image: "img/products/product12.png",
+                category: "livestock",
+                link: "products/product12.html"
+            },
+            {
+                id: 13,
+                name: "VetPachak",
+                description: "Probiotic & Enzyme Bolus with the power of Amino Acids, Nux Vomica & Liver Extract",
+                image: "img/products/product13.png",
+                category: "pets",
+                link: "products/product13.html"
+            },
+            {
+                id: 14,
+                name: "MinGrow",
+                description: "Premium Minerals & Vitamins Concentrate",
+                image: "img/products/product14.png",
+                category: "poultry",
+                link: "products/product14.html"
+            },
+            {
+                id: 15,
+                name: "Zigro-HB",
+                description: "Caramel Flavoured Malt Based comprehensive supplement for livestock & poultry",
+                image: "img/products/product15.png",
+                category: "equine",
+                link: "products/product15.html"
+            },
+            {
+                id: 16,
+                name: "HealKing",
+                description: "Advanced wound care spray for complete healing and protection",
+                image: "img/products/product16.png",
+                category: "livestock",
+                link: "products/product16.html"
+            },
+            {
+                id: 17,
+                name: "WomriZap",
+                description: "Wipes out Worms",
+                image: "img/products/product17.png",
+                category: "pets",
+                link: "products/product17.html"
+            },
+            {
+                id: 18,
+                name: "Tropicare-Plus",
+                description: "Ayurvedic Proprietary Veterinary Medicine",
+                image: "img/products/product18.png",
+                category: "poultry",
+                link: "products/product18.html"
+            },
+            {
+                id: 19,
+                name: "Paw-Red",
+                description: "Improve Platlet and HB",
+                image: "img/products/product19.png",
+                category: "equine",
+                link: "products/product19.html"
+            },
+            {
+                id: 20,
+                name: "CalHop-Junior",
+                description: "Ayurvedic Proprietary Veterinary Medicine",
+                image: "img/products/product20.png",
+                category: "livestock",
+                link: "products/product20.html"
+            },
+            {
+                id: 21,
+                name: "AshwaCare",
+                description: "Relieves stress, improve FCR ",
+                image: "img/products/product21.png",
+                category: "poultry",
+                link: "products/product21.html"
+            },
+            {
+                id: 22,
+                name: "AshwaFlex-Powder",
+                description: "unique suppliment for joints & Muscle Care",
+                image: "img/products/product22.png",
+                category: "pets",
+                link: "products/product22.html"
+            },
+            {
+                id: 23,
+                name: "AshwaHoof-Powder",
+                description: "provides all the nutrients required for optimum hoof health",
+                image: "img/products/product23.png",
+                category: "equine",
+                link: "products/product23.html"
+            },
+            {
+                id: 24,
+                name: "AshwaMin-Powder",
+                description: "An Optimized formulation of Chelated minerals, Essential Vitamins and Amino acids",
+                image: "img/products/product24.png",
+                category: "livestock",
+                link: "products/product24.html"
+            }
+        ];
+
+        // Filter for pet products only
+        const petProducts = allProducts.filter(product => product.category === 'pets');
+
+        // Global variables
+        let filteredProducts = [...petProducts];
+        let currentDisplayedProducts = [];
+        let productsPerPage = 9;
+        let currentPage = 1;
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded, pet products count:', petProducts.length);
+            
+            // Hide loader
+            setTimeout(() => {
+                const loader = document.getElementById('loader');
+                if (loader) loader.style.display = 'none';
+            }, 1000);
+            
+            // Initialize page
+            initializePage();
+            setupEventListeners();
+            displayProducts();
+            updateProductCount();
+        });
+
+        // Initialize page animations and observers
+        function initializePage() {
+            // Initialize scroll animations
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            // Observe all fade-in sections
+            document.querySelectorAll('.fade-in-section').forEach((el) => {
+                observer.observe(el);
+            });
+
+            // Animate page header
+            setTimeout(() => {
+                const header = document.querySelector('.page-header');
+                if (header) header.classList.add('visible');
+            }, 200);
+        }
+
+        // Setup all event listeners
+        function setupEventListeners() {
+            // Search functionality
+            const searchInput = document.getElementById('searchInput');
+            if (searchInput) {
+                searchInput.addEventListener('input', debounce(handleSearch, 300));
+            }
+
+            // Sort functionality
+            const sortBy = document.getElementById('sortBy');
+            if (sortBy) {
+                sortBy.addEventListener('change', handleSort);
+            }
+
+            // Load more functionality
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            if (loadMoreBtn) {
+                loadMoreBtn.addEventListener('click', loadMoreProducts);
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Search functionality
+        function handleSearch(event) {
+            const searchTerm = event.target.value.toLowerCase().trim();
+            
+            if (searchTerm === '') {
+                filteredProducts = [...petProducts];
+            } else {
+                filteredProducts = petProducts.filter(product => 
+                    product.name.toLowerCase().includes(searchTerm) ||
+                    product.description.toLowerCase().includes(searchTerm)
+                );
+            }
+            
+            resetPagination();
+            displayProducts();
+            updateProductCount();
+        }
+
+        // Sort functionality
+        function handleSort() {
+            const sortValue = document.getElementById('sortBy').value;
+            
+            switch (sortValue) {
+                case 'name-asc':
+                    filteredProducts.sort((a, b) => a.name.localeCompare(b.name));
+                    break;
+                case 'name-desc':
+                    filteredProducts.sort((a, b) => b.name.localeCompare(a.name));
+                    break;
+                default:
+                    // Default order
+                    filteredProducts = filteredProducts.sort((a, b) => a.id - b.id);
+            }
+            
+            resetPagination();
+            displayProducts();
+        }
+
+        // Reset pagination
+        function resetPagination() {
+            currentPage = 1;
+            currentDisplayedProducts = [];
+        }
+
+        // Display products
+        function displayProducts() {
+            const productsGrid = document.getElementById('productsGrid');
+            const noResults = document.getElementById('noResults');
+            const loadMoreContainer = document.getElementById('loadMoreContainer');
+            
+            console.log('Displaying products, filtered count:', filteredProducts.length);
+            
+            if (filteredProducts.length === 0) {
+                // Show no results
+                if (productsGrid) productsGrid.style.display = 'none';
+                if (noResults) noResults.style.display = 'block';
+                if (loadMoreContainer) loadMoreContainer.style.display = 'none';
+                return;
+            }
+            
+            // Hide no results
+            if (productsGrid) productsGrid.style.display = 'grid';
+            if (noResults) noResults.style.display = 'none';
+            
+            // Calculate products to show
+            const startIndex = (currentPage - 1) * productsPerPage;
+            const endIndex = startIndex + productsPerPage;
+            const productsToShow = filteredProducts.slice(0, endIndex);
+            
+            // Clear grid and add products
+            if (productsGrid) {
+                productsGrid.innerHTML = '';
+                
+                productsToShow.forEach((product, index) => {
+                    const productCard = createProductCard(product, index);
+                    productsGrid.appendChild(productCard);
+                });
+            }
+            
+            // Update current displayed products
+            currentDisplayedProducts = productsToShow;
+            
+            // Show/hide load more button
+            if (loadMoreContainer) {
+                if (endIndex >= filteredProducts.length) {
+                    loadMoreContainer.style.display = 'none';
+                } else {
+                    loadMoreContainer.style.display = 'block';
+                }
+            }
+            
+            // Initialize product images
+            setTimeout(() => {
+                initializeProductImages();
+            }, 100);
+        }
+
+        // Create product card HTML
+        function createProductCard(product, index) {
+            const card = document.createElement('div');
+            card.className = 'product-card-all';
+            card.style.animationDelay = `${(index % productsPerPage) * 0.1}s`;
+            
+            card.innerHTML = `
+                <div class="product-image-all">
+                    <img src="${product.image}" alt="${product.name} Product" class="product-img-all" loading="lazy">
+                </div>
+                <div class="product-info-all">
+                    <div>
+                        <div class="product-category">Pet</div>
+                        <h5>${product.name}</h5>
+                        <p>${product.description}</p>
+                    </div>
+                    <a href="${product.link}" class="btn-view-details-all">View Details</a>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Load more products
+        function loadMoreProducts() {
+            currentPage++;
+            displayProducts();
+            updateProductCount();
+            
+            // Scroll to new products
+            setTimeout(() => {
+                const newProducts = document.querySelectorAll('.product-card-all');
+                if (newProducts.length > 0) {
+                    const scrollTarget = newProducts[Math.max(0, newProducts.length - productsPerPage)];
+                    scrollTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }, 100);
+        }
+
+        // Update product count
+        function updateProductCount() {
+            const productCount = document.getElementById('productCount');
+            if (productCount) {
+                productCount.textContent = currentDisplayedProducts.length;
+            }
+        }
+
+        // Clear search filter
+        function clearFilters() {
+            const searchInput = document.getElementById('searchInput');
+            const sortBy = document.getElementById('sortBy');
+            
+            if (searchInput) searchInput.value = '';
+            if (sortBy) sortBy.value = 'default';
+            
+            filteredProducts = [...petProducts];
+            resetPagination();
+            displayProducts();
+            updateProductCount();
+        }
+
+        // Make clearFilters globally available
+        window.clearFilters = clearFilters;
+
+        // Initialize product images with loading states
+        function initializeProductImages() {
+            const productImages = document.querySelectorAll('.product-img-all');
+            
+            productImages.forEach(img => {
+                // Add loading class initially
+                img.classList.add('loading');
+                
+                // Handle successful image load
+                img.addEventListener('load', function() {
+                    this.classList.remove('loading');
+                    this.classList.add('loaded');
+                });
+                
+                // Handle image load error
+                img.addEventListener('error', function() {
+                    console.log(`Failed to load image: ${this.src}`);
+                    this.classList.remove('loading');
+                    this.classList.add('error');
+                    
+                    // Create fallback placeholder
+                    const container = this.parentElement;
+                    const productName = this.alt.replace(' Product', '');
+                    
+                    // Create fallback div
+                    const fallback = document.createElement('div');
+                    fallback.className = 'product-placeholder-fallback-all';
+                    fallback.innerHTML = `
+                        <div class="fallback-icon-all">
+                            <i class="fas fa-paw"></i>
+                        </div>
+                        <div class="fallback-text-all">${productName}</div>
+                    `;
+                    
+                    // Hide the image and show fallback
+                    this.style.display = 'none';
+                    container.appendChild(fallback);
+                });
+                
+                // Trigger load event if image is already cached
+                if (img.complete) {
+                    img.dispatchEvent(new Event('load'));
+                }
+            });
+        }
+
+        // Debounce function for search
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            // Adjust products per page based on screen size
+            const oldProductsPerPage = productsPerPage;
+            
+            if (window.innerWidth <= 768) {
+                productsPerPage = 6;
+            } else if (window.innerWidth <= 1024) {
+                productsPerPage = 8;
+            } else {
+                productsPerPage = 9;
+            }
+            
+            // Re-display products if products per page changed
+            if (oldProductsPerPage !== productsPerPage) {
+                resetPagination();
+                displayProducts();
+                updateProductCount();
+            }
+        });
+    </script>
+</body>
+</html>

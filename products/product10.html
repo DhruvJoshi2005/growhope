@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalHope Bolus - With The Power of Shatavari, Jivanti, Kamboji & Safed Musli | GrowHope</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Top Contact Bar */
+        .contact-info {
+            background: #333;
+            padding: 12px 0;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: #25d366;
+        }
+
+        .contact-info i {
+            margin-right: 8px;
+            color: #0077b6;
+        }
+
+        /* Main Navigation Bar */
+        .main-navbar {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 0;
+        }
+
+        .navbar-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            min-height: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0077b6;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .navbar-center {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .navbar-nav {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+            flex-wrap: nowrap;
+            flex-direction: row;
+        }
+
+        .navbar-nav li {
+            flex-shrink: 0;
+            display: inline-block;
+        }
+
+        .navbar-nav .nav-link {
+            font-size: 18px;
+            font-weight: 500;
+            color: #333;
+            margin: 0 25px;
+            padding: 10px 0;
+            transition: color 0.3s;
+            text-decoration: none;
+            white-space: nowrap;
+            display: inline-block;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #0077b6;
+        }
+
+        .contact-buttons {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .contact-buttons a {
+            font-size: 16px;
+            padding: 12px 18px;
+            margin: 0 5px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+
+        .btn-call {
+            background: #ff6b6b;
+            color: white;
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+        }
+
+        .btn-call:hover, .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            color: white;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Product Section */
+        .product-section {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: start;
+            margin-bottom: 3rem;
+        }
+
+        /* Product Image with Box */
+        .product-image-container {
+            border: 3px solid #0077b6;
+            border-radius: 15px;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #fff 0%, #f0f8ff 100%);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 280px;
+            height: 320px;
+            object-fit: contain;
+            margin-bottom: 1.5rem;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .product-tagline {
+            font-style: italic;
+            color: #0077b6;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        /* Product Info - No Boxes */
+        .product-info {
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .product-title {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #0077b6;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-subtitle {
+            font-size: 1.5rem;
+            color: #666;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .product-description {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #0077b6;
+            margin: 2rem 0 1rem 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .benefits-list, .usage-info, .presentation-info {
+            margin-bottom: 2rem;
+        }
+
+        .benefits-list li, .usage-info p, .presentation-info p {
+            margin-bottom: 0.8rem;
+            color: #555;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .benefits-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .benefits-list li:before {
+            content: "•";
+            color: #0077b6;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-right: 0.5rem;
+        }
+
+        .usage-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .usage-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #0077b6;
+        }
+
+        .usage-item h4 {
+            color: #0077b6;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #0077b6 0%, #005a8c 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 119, 182, 0.3);
+            margin-top: 2rem;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 119, 182, 0.4);
+            background: linear-gradient(135deg, #005a8c 0%, #004466 100%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .product-section {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+
+            .product-title {
+                font-size: 2.5rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .usage-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+        /* Additional Responsive Improvements for Product Page */
+
+/* Extra Large Screens (1440px+) */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1400px;
+  }
+  
+  .product-section {
+    gap: 5rem;
+  }
+  
+  .product-image {
+    max-width: 400px;
+    height: 450px;
+  }
+  
+  .product-title {
+    font-size: 3.5rem;
+  }
+}
+
+/* Large Tablets (992px - 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .navbar-nav .nav-link {
+    margin: 0 20px;
+    font-size: 17px;
+  }
+  
+  .contact-buttons a {
+    padding: 10px 16px;
+    font-size: 15px;
+  }
+  
+  .product-section {
+    gap: 3rem;
+  }
+  
+  .product-title {
+    font-size: 2.8rem;
+  }
+  
+  .product-subtitle {
+    font-size: 1.4rem;
+  }
+}
+
+/* Medium Tablets (768px - 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .navbar-container {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .navbar-center {
+    order: 3;
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .navbar-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .navbar-nav .nav-link {
+    margin: 5px 15px;
+    font-size: 16px;
+  }
+  
+  .contact-buttons {
+    order: 2;
+  }
+  
+  .product-section {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: left;
+  }
+  
+  .product-image-container {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .product-title {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  
+  .product-subtitle {
+    text-align: center;
+  }
+  
+  .usage-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small Tablets and Large Phones (576px - 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+  .contact-info {
+    padding: 10px 0;
+  }
+  
+  .contact-info a {
+    font-size: 15px;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .contact-info > div > div {
+    flex-direction: column !important;
+    gap: 0.8rem !important;
+  }
+  
+  .main-navbar {
+    padding: 12px 0;
+  }
+  
+  .navbar-container {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 1.5rem;
+  }
+  
+  .navbar-brand {
+    font-size: 24px;
+  }
+  
+  .navbar-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .navbar-nav .nav-link {
+    margin: 5px 12px;
+    font-size: 15px;
+  }
+  
+  .contact-buttons {
+    gap: 10px;
+  }
+  
+  .contact-buttons a {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+  
+  .container {
+    margin: 1.5rem auto;
+    padding: 0 1.5rem;
+  }
+  
+  .product-section {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .product-image-container {
+    padding: 1.5rem;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .product-image {
+    max-width: 300px;
+    height: 350px;
+    margin-bottom: 1rem;
+  }
+  
+  .product-tagline {
+    font-size: 1rem;
+  }
+  
+  .product-title {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 1.2rem;
+  }
+  
+  .product-subtitle {
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.2rem;
+    margin: 1.5rem 0 0.8rem 0;
+  }
+  
+  .benefits-list li,
+  .usage-info p,
+  .presentation-info p {
+    font-size: 0.95rem;
+    margin-bottom: 0.7rem;
+  }
+  
+  .usage-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .usage-item {
+    padding: 1.2rem;
+  }
+  
+  .usage-item h4 {
+    font-size: 1rem;
+  }
+  
+  .cta-button {
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    display: block;
+    text-align: center;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Extra Small Phones (up to 575px) */
+@media (max-width: 575px) {
+  body {
+    font-size: 16px;
+  }
+  
+  .contact-info {
+    padding: 8px 0;
+  }
+  
+  .contact-info a {
+    font-size: 14px;
+    justify-content: center;
+  }
+  
+  .contact-info > div > div {
+    flex-direction: column !important;
+    gap: 0.6rem !important;
+    padding: 0 1rem !important;
+  }
+  
+  .main-navbar {
+    padding: 10px 0;
+  }
+  
+  .navbar-container {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 1rem;
+  }
+  
+  .navbar-brand {
+    font-size: 22px;
+  }
+  
+  .navbar-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px 0;
+  }
+  
+  .navbar-nav .nav-link {
+    margin: 3px 10px;
+    font-size: 14px;
+    padding: 8px 0;
+  }
+  
+  .contact-buttons {
+    flex-direction: row;
+    gap: 8px;
+  }
+  
+  .contact-buttons a {
+    padding: 8px 14px;
+    font-size: 13px;
+    flex: 1;
+    text-align: center;
+    min-width: 120px;
+  }
+  
+  .container {
+    margin: 1rem auto;
+    padding: 0 1rem;
+  }
+  
+  .product-section {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .product-image-container {
+    padding: 1.2rem;
+    border-radius: 12px;
+    margin: 0 auto;
+    max-width: 100%;
+  }
+  
+  .product-image {
+    max-width: 250px;
+    height: 300px;
+    margin-bottom: 1rem;
+    padding: 15px;
+  }
+  
+  .product-tagline {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  
+  .product-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  
+  .product-subtitle {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 1.2rem;
+  }
+  
+  .product-description {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 1.1rem;
+    margin: 1.2rem 0 0.8rem 0;
+  }
+  
+  .benefits-list li,
+  .usage-info p,
+  .presentation-info p {
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+    line-height: 1.5;
+  }
+  
+  .usage-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+  }
+  
+  .usage-item {
+    padding: 1rem;
+    border-radius: 8px;
+  }
+  
+  .usage-item h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .usage-item p {
+    font-size: 0.85rem;
+  }
+  
+  .cta-button {
+    padding: 0.8rem 1.8rem;
+    font-size: 0.95rem;
+    margin-top: 1.2rem;
+    display: block;
+    text-align: center;
+    width: 100%;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+  }
+}
+
+/* Ultra Small Screens (up to 374px) */
+@media (max-width: 374px) {
+  .contact-info a {
+    font-size: 13px;
+    padding: 0 5px;
+  }
+  
+  .navbar-brand {
+    font-size: 20px;
+  }
+  
+  .navbar-nav .nav-link {
+    margin: 2px 8px;
+    font-size: 13px;
+  }
+  
+  .contact-buttons {
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+  }
+  
+  .contact-buttons a {
+    padding: 8px 12px;
+    font-size: 12px;
+    width: 100%;
+    max-width: 150px;
+  }
+  
+  .container {
+    padding: 0 0.8rem;
+  }
+  
+  .product-image-container {
+    padding: 1rem;
+  }
+  
+  .product-image {
+    max-width: 220px;
+    height: 280px;
+    padding: 12px;
+  }
+  
+  .product-tagline {
+    font-size: 0.85rem;
+  }
+  
+  .product-title {
+    font-size: 1.8rem;
+  }
+  
+  .product-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .section-title {
+    font-size: 1rem;
+  }
+  
+  .benefits-list li,
+  .usage-info p,
+  .presentation-info p {
+    font-size: 0.85rem;
+  }
+  
+  .usage-item {
+    padding: 0.8rem;
+  }
+  
+  .usage-item h4 {
+    font-size: 0.9rem;
+  }
+  
+  .usage-item p {
+    font-size: 0.8rem;
+  }
+  
+  .cta-button {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+    max-width: 250px;
+  }
+}
+
+/* Landscape Mode Adjustments for Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .main-navbar {
+    padding: 8px 0;
+  }
+  
+  .navbar-container {
+    gap: 8px;
+  }
+  
+  .navbar-nav .nav-link {
+    margin: 2px 8px;
+    padding: 4px 0;
+  }
+  
+  .contact-buttons {
+    flex-direction: row;
+  }
+  
+  .contact-buttons a {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  
+  .container {
+    margin: 0.5rem auto;
+  }
+  
+  .product-section {
+    gap: 1.5rem;
+  }
+  
+  .product-image-container {
+    padding: 1rem;
+  }
+  
+  .product-image {
+    height: 200px;
+    max-width: 200px;
+  }
+  
+  .product-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .section-title {
+    margin: 1rem 0 0.6rem 0;
+  }
+}
+
+/* Container max-width adjustments */
+@media (max-width: 1199px) {
+  .navbar-container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar-container {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar-container {
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 575px) {
+  .navbar-container {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+}
+
+/* Touch-friendly button sizes for mobile */
+@media (max-width: 767px) {
+  .contact-buttons a,
+  .cta-button {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  
+  .navbar-nav .nav-link {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    touch-action: manipulation;
+  }
+}
+
+/* Fix for contact info layout on all screen sizes */
+@media (max-width: 991px) {
+  .contact-info > div > div {
+    flex-direction: column !important;
+    text-align: center;
+  }
+  
+  .contact-info a {
+    justify-content: center;
+  }
+}
+
+/* Ensure proper spacing and alignment */
+@media (max-width: 480px) {
+  .product-section {
+    margin-bottom: 2rem;
+  }
+  
+  .product-info {
+    text-align: left;
+  }
+  
+  .benefits-list {
+    padding-left: 0;
+    margin-left: 0;
+  }
+  
+  .benefits-list li:before {
+    margin-right: 0.3rem;
+  }
+}
+
+/* Fix for very small screens with limited height */
+@media (max-height: 600px) and (max-width: 767px) {
+  .main-navbar {
+    padding: 5px 0;
+  }
+  
+  .container {
+    margin: 0.5rem auto;
+  }
+  
+  .product-section {
+    gap: 1.5rem;
+  }
+  
+  .product-image {
+    height: 250px;
+  }
+  
+  .product-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* Ensure images don't break layout on any screen */
+@media (max-width: 767px) {
+  .product-image {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    max-height: 300px;
+  }
+}
+
+/* Improved focus states for accessibility */
+@media (max-width: 767px) {
+  .navbar-nav .nav-link:focus,
+  .contact-buttons a:focus,
+  .cta-button:focus {
+    outline: 2px solid #0077b6;
+    outline-offset: 2px;
+  }
+}
+
+/* Performance optimizations for mobile */
+@media (max-width: 767px) {
+  * {
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+  
+  .product-image-container {
+    will-change: auto;
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Top Contact Bar -->
+    <div class="contact-info">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
+            <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <a href="https://maps.google.com/?q=Plot+No.+10+Industrial+Area+Sainsiwala+Himuda+Baddi+HP" style="text-decoration: none;">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Plot No. 10, Industrial Area, Sainsiwala, Himuda, Baddi (HP)
+                </a>
+                <a href="tel:+917814145581" style="text-decoration: none;">
+                    <i class="fas fa-phone-alt"></i>
+                    +91 78141-45581
+                </a>
+                <a href="mailto:info@growhope.in" style="text-decoration: none;">
+                    <i class="fas fa-envelope"></i>
+                    info@growhope.in
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <a href="index.html" class="navbar-brand">
+                <i class="fas fa-seedling" style="margin-right: 8px;"></i>GrowHope
+            </a>
+
+            <!-- Navigation Menu (Center) -->
+            <div class="navbar-center">
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About Us</a></li>
+                    <li><a href="index.html#products" class="nav-link">Products</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Buttons (Right) -->
+            <div class="contact-buttons">
+                <a href="tel:+917814145581" class="btn-call">
+                    <i class="fas fa-phone" style="margin-right: 8px;"></i>Call Now
+                </a>
+                <a href="https://wa.me/917814145581" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp" style="margin-right: 8px;"></i>WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="product-section">
+            <!-- Product Image with Box -->
+            <div class="product-image-container">
+                <img src="./../img/products/product10.png" alt="CalHope Bolus" class="product-image">
+                <p class="product-tagline">"With The Power of herbal ingredients for enhanced milk production"</p>
+            </div>
+
+            <!-- Product Info without boxes -->
+            <div class="product-info">
+                <h1 class="product-title">CalHope</h1>
+                <h2 class="product-subtitle">Bolus</h2>
+                <p class="product-description">With The Power of Shatavari, Jivanti, Kamboji & Safed Musli</p>
+
+                <h3 class="section-title">Benefits:</h3>
+                <ul class="benefits-list">
+                    <li>Increases alveolar contraction resulting in smooth milk let down</li>
+                    <li>Zinc & copper Glycinate Regenerate Keratin lining in teat canal & udder</li>
+                    <li>Increases Milk quality & Milk Production</li>
+                </ul>
+
+                <h3 class="section-title">Feeding Instructions:</h3>
+                <div class="usage-grid">
+                    <div class="usage-item">
+                        <h4>Dosage</h4>
+                        <p>1 Bolus twice daily for 5 days or as directed by Animal Nutritionist</p>
+                    </div>
+                </div>
+
+                <h3 class="section-title">Packing:</h3>
+                <ul class="benefits-list">
+                    <li>10 Bolus Pack</li>
+                </ul>
+                
+                <a href="https://wa.me/917814145581?text=I'm interested in CalHope Bolus. Please provide more details." class="cta-button">Enquire Now</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
